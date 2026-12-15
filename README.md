@@ -4,12 +4,12 @@ A simple bank account application developed in C#
 
 ## Features
 
-• Deposits increase the account balance. 
-• Withdrawals decrease the account balance. 
-• Every transaction must be recorded with its date and amount. 
-• The statement must include the balance after each transaction. 
-• Transactions must appear from newest to oldest. 
-• Persistence is not required; an in-memory implementation is sufficient.
+- Deposits increase the account balance.
+- Withdrawals decrease the account balance.
+- Every transaction must be recorded with its date and amount.
+- The statement must include the balance after each transaction.
+- Transactions must appear from newest to oldest.
+- Persistence is not required; an in-memory implementation is sufficient.
 
 ## Example Statement
 
